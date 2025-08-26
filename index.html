@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="user-info"
+            <div id="username-display"></div>
+            <div id="level-display">Level: <span id="level">0</span></div>
+        </div>
+        
+        <div class="game-board">
+            <div class="block-row">
+                <div class="block-container">
+                    <div class="block green" data-color="0"></div>
+                    <div class="block-text">Green 0</div>
+                </div>
+                <div class="block-container">
+                    <div class="block red" data-color="1"></div>
+                    <div class="block-text">Red 1</div>
+                </div>
+            </div>
+            <div class="block-row">
+                <div class="block-container">
+                    <div class="block yellow" data-color="2"></div>
+                    <div class="block-text">Yellow 2</div>
+                </div>
+                <div class="block-container">
+                    <div class="block blue" data-color="3"></div>
+                    <div class="block-text">Blue 3</div>
+                </div>
+            </div>
+        </div>
+        
+        <button id="start-btn" class="btn">Start Game</button>
+        <button id="restart-btn" class="btn hidden">Restart Game</button>
+        
+        <div id="message" class="message hidden"></div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
